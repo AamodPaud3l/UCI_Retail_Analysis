@@ -24,7 +24,7 @@ The notebook demonstrates:
 3. **Segmentation**: RFM (Recency, Frequency, Monetary) analysis  
 4. **Forecasting**: sales forecast using Prophet  
 
-## ▶Run in Google Colab
+## Run in Google Colab
 Click below to open and run the notebook in Google Colab:  
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AamodPaud3l/UCI_Retail_Analysis/blob/main/UCI_Retail_Manual_Workflow.ipynb)  
